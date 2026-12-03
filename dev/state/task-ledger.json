@@ -68,5 +68,17 @@
       "gh pr diff 407 --patch -> package-lock.json updates proxy-addr to 2.0.8 and source-map-js to 1.2.2"
     ],
     "last_verified": "2026-10-07T14:14:00+02:00"
+  },
+  "issue-423-pr-424-merge-resolution": {
+    "status": "done",
+    "evidence": [
+      "gh issue list --state open --limit 1 --json number,title,url,createdAt,updatedAt,body,labels -> latest open issue #423; linked PR #424 fixes it",
+      "npm audit --json -> critical=0, high=0; named cross-spawn/ws advisories absent",
+      "make lint -> exited 0",
+      "make test -> backend 442 passed (4 skipped), frontend 186 passed",
+      "gh run watch 47040671268 --exit-status -> CI Pipeline Complete; Level 1-5, E2E, integration, Docker, and managed yt-dlp checks passed",
+      "gh pr view 424 --json mergeStateStatus,mergeable,headRefOid -> mergeStateStatus=CLEAN, mergeable=MERGEABLE at 87f96b4f85a7dc2c5e3d00f637e2b9e656fd91ad"
+    ],
+    "last_verified": "2026-12-03T05:15:48Z"
   }
 }
