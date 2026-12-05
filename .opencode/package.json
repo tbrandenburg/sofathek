@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@opencode-ai/plugin": "1.15.13"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "zod": "4.6.7",
+    "toml": "5.0.1",
+    "effect": "4.0.0"
+  }
+}
