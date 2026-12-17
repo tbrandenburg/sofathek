@@ -80,5 +80,17 @@
       "gh pr view 424 --json mergeStateStatus,mergeable,headRefOid -> mergeStateStatus=CLEAN, mergeable=MERGEABLE at 87f96b4f85a7dc2c5e3d00f637e2b9e656fd91ad"
     ],
     "last_verified": "2026-12-03T05:15:48Z"
+  },
+  "issue-427-pr-428-ci-resolution": {
+    "status": "done",
+    "evidence": [
+      "gh issue list --state open --limit 10 --json number,title,url,createdAt,updatedAt,body,closedAt -> latest open issue #427",
+      "gh pr list --state all --search 427 --json number,title,url,state,body,headRefName,baseRefName -> linked open PR #428",
+      "gh pr view 428 --json mergeable,mergeStateStatus,statusCheckRollup -> mergeable=MERGEABLE, mergeStateStatus=UNSTABLE, checks still in progress",
+      "gh run watch 50060327542 --exit-status -> CI Pipeline Complete; Static Analysis, Build & Functional, Unit Tests, E2E, Integration, Docker startup, and managed yt-dlp checks all passed",
+      "gh pr checks 428 -> 10 checks passed, 0 failed",
+      "gh pr view 428 --json mergeable,mergeStateStatus,statusCheckRollup -> mergeable=MERGEABLE, mergeStateStatus=CLEAN"
+    ],
+    "last_verified": "2026-12-17T13:13:40Z"
   }
 }
