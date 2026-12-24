@@ -123,6 +123,5 @@ grep "32 tests" docs/issue-193-resolution.md
 
 ## Metadata
 
-- **Investigated by**: GHAR
 - **Timestamp**: 2026-03-24T00:00:00Z
 - **Artifact**: `.claude/PRPs/issues/issue-202.md`

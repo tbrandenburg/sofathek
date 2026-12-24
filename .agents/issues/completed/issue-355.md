@@ -870,7 +870,6 @@ cd backend && npm run lint
 
 ## Metadata
 
-- **Investigated by**: issue-resolution-workflow
 - **Timestamp**: 2026-07-20T15:27:51Z
 - **Artifact**: `.agents/issues/issue-355.md`
 </content>

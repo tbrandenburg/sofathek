@@ -182,6 +182,4 @@ cd backend && npm run type-check
 
 ## Metadata
 
-- **Investigated by**: GHAR
 - **Timestamp**: 2026-03-16T12:30:00Z
-- **Artifact**: `.ghar/issues/issue-123.md`

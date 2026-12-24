@@ -173,7 +173,6 @@ make test     # ✅ 350 tests passed
 
 ## Metadata
 
-- **Investigated by**: GHAR (github-actions bot)
 - **Implemented by**: Claude (OpenCode)
 - **Investigation Timestamp**: 2026-03-17T00:00:00.000Z
 - **Implementation Timestamp**: 2026-03-17T22:06:00.000Z

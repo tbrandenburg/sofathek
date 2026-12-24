@@ -256,6 +256,4 @@ npm run lint
 
 ## Metadata
 
-- **Investigated by**: GHAR
 - **Timestamp**: 2026-03-08T18:45:00.000Z
-- **Artifact**: `.ghar/issues/issue-31.md`

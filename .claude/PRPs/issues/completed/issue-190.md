@@ -319,6 +319,5 @@ npm run lint
 
 ## Metadata
 
-- **Investigated by**: GHAR
 - **Timestamp**: 2026-03-23T15:30:00Z
 - **Artifact**: `.claude/PRPs/issues/issue-190.md`

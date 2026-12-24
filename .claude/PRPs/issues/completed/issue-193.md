@@ -248,7 +248,6 @@ cd frontend && npx playwright test --project=chromium
 
 ## Metadata
 
-- **Investigated by**: GHAR
 - **Timestamp**: 2026-03-23T21:30:00Z
 - **Resolution**: 2026-03-24T11:07:00Z
 - **Artifact**: `.claude/PRPs/issues/completed/issue-193.md`
