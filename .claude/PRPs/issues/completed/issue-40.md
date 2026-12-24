@@ -8,7 +8,7 @@ status: archived
 
 # Issue #40 Investigation Artifact Snapshot
 
-This artifact was reconstructed from the GitHub investigation comment because the referenced
+This artifact was reconstructed from the GitHub investigation comment.
 
 ## Root cause
 
