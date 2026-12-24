@@ -32,7 +32,6 @@ High-quality fix that directly addresses root cause with comprehensive test cove
 
 ## Source
 
-Implementation followed investigation comment from GHAR system in issue #160, dated 2026-03-17T00:00:00.000Z.
 
 ## Status
 

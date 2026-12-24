@@ -410,6 +410,5 @@ cd backend && npm run lint
 
 ## Metadata
 
-- **Investigated by**: GHAR
 - **Timestamp**: 2026-03-19T22:20:00+00:00
 - **Artifact**: `.claude/PRPs/issues/issue-181.md`

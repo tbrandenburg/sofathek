@@ -9,7 +9,6 @@ status: archived
 # Issue #40 Investigation Artifact Snapshot
 
 This artifact was reconstructed from the GitHub investigation comment because the referenced
-artifact file (`.ghar/issues/issue-40.md`) was not present in the repository.
 
 ## Root cause
 

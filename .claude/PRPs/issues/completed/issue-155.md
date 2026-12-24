@@ -94,5 +94,4 @@ The issue has been fully resolved:
 
 ---
 
-*Implementation completed by Claude using prp-issue-fix workflow*
 *Artifact archived: 2026-03-17T12:06:00.000Z*

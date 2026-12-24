@@ -183,8 +183,6 @@ temp/
 test_output.zip
 .playwright-mcp/
 
-# Ghar issue management artifacts
-.ghar/
 
 # Development tracking artifacts
 dev/

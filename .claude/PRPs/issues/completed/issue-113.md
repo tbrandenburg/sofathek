@@ -163,7 +163,6 @@ cd backend && npm run build        # ✅ PASS
 
 ## Metadata
 
-- **Investigated by**: GHAR (GitHub issue comment)
 - **Implemented by**: Claude (OpenCode Agent)
 - **Implementation Date**: 2026-03-16
 - **Artifact**: `.claude/PRPs/issues/completed/issue-113.md`

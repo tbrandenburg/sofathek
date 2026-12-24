@@ -498,6 +498,5 @@ make test
 
 ## Metadata
 
-- **Investigated by**: issue-resolution-workflow
 - **Timestamp**: 2026-06-22T00:00:00Z
 - **Artifact**: `.agents/issues/issue-348.md`

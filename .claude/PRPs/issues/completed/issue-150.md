@@ -101,5 +101,4 @@ None - implemented exactly as specified in the artifact investigation.
 
 ---
 
-*Automated implementation following prp-issue-fix protocol*  
 *Artifact archived: 2026-03-17T07:04:00.000Z*
